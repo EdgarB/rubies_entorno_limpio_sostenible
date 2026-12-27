@@ -6,7 +6,7 @@
 # 2.[ ] Define roadmap
 # 3.[ ] Rename on code and tooling
 # 4.[ ] Finish first new feature on roadmap
-#***************************************************
+# ***************************************************
 
 
 # Seamlessly manage your app’s Ruby environment with rbenv.
