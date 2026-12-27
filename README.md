@@ -1,3 +1,14 @@
+# **************************************************
+# Moving from rbenv to rubies_administrador
+# **************************************************
+# Tasks
+# 1.[ ] Document current fork
+# 2.[ ] Define roadmap
+# 3.[ ] Rename on code and tooling
+# 4.[ ] Finish first new feature on roadmap
+#***************************************************
+
+
 # Seamlessly manage your app’s Ruby environment with rbenv.
 
 rbenv is a version manager tool for the Ruby programming language on Unix-like systems. It is useful for switching between multiple Ruby versions on the same machine and for ensuring that each project you are working on always runs on the correct Ruby version.
