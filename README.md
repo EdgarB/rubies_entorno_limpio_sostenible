@@ -1,5 +1,5 @@
 # **************************************************
-# Moving from rbenv to rubies_administrador
+# Moving from rbenv to rbels
 # **************************************************
 # Tasks
 # 1.[ ] Document current fork
